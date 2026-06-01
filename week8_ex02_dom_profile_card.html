@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dynamic Profile Card</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; padding: 40px; }
+    
+    #profileCard {
+      display: inline-block;
+      padding: 30px;
+      border: 2px solid #ccc;
+      border-radius: 10px;
+      width: 300px;
+    }
+
+    #profileImage {
+      border-radius: 50%;
+      width: 100px;
+      height: 100px;
+    }
+
+    button {
+      margin: 5px;
+      padding: 8px 16px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    /* Task 3 - this class gets toggled on and off */
+    .active-status {
+      background-color: #d4edda;
+      border-color: green;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="profileCard">
+    <img id="profileImage" src="https://placehold.co/100x100" alt="Profile Image">
+    <h2 id="profileName">John Doe</h2>
+    <p id="profileRole">Software Developer</p>
+    <p id="profileBio">Passionate about coding and learning new technologies.</p>
+    <button id="updateNameBtn">Update Name</button>
+    <button id="updateRoleBtn">Update Role</button>
+    <button id="toggleStatusBtn">Toggle Active Status</button>
+    <button id="changeImageBtn">Change Image</button>
+  </div>
+
+  <script src="week8_ex02_dom_profile_card.js"></script>
+
+</body>
+</html>
