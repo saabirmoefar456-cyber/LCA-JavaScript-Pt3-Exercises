@@ -1,0 +1,17 @@
+[
+  { "id": 1, "name": "Aisha Patel", "role": "Frontend Developer", "skills": ["HTML", "CSS", "React"], "available": true },
+  { "id": 2, "name": "Kwame Mensah", "role": "Backend Developer", "skills": ["Node.js", "Express", "MongoDB"], "available": false },
+  { "id": 3, "name": "Fatima Nkosi", "role": "Full Stack Developer", "skills": ["Vue.js", "Python", "PostgreSQL"], "available": true },
+  { "id": 4, "name": "Tariq Osman", "role": "UI/UX Designer", "skills": ["Figma", "CSS", "JavaScript"], "available": false },
+  { "id": 5, "name": "Lerato Dlamini", "role": "Frontend Developer", "skills": ["React", "TypeScript", "Tailwind"], "available": true },
+  { "id": 6, "name": "Chidi Okonkwo", "role": "DevOps Engineer", "skills": ["Docker", "AWS", "Linux"], "available": false },
+  { "id": 7, "name": "Amara Diallo", "role": "Mobile Developer", "skills": ["Flutter", "Dart", "Firebase"], "available": true },
+  { "id": 8, "name": "Sipho Zulu", "role": "Backend Developer", "skills": ["Java", "Spring Boot", "MySQL"], "available": true },
+  { "id": 9, "name": "Nadia El-Amin", "role": "Data Engineer", "skills": ["Python", "SQL", "Apache Spark"], "available": false },
+  { "id": 10, "name": "Kofi Asante", "role": "Full Stack Developer", "skills": ["JavaScript", "React", "Node.js"], "available": true },
+  { "id": 11, "name": "Zara Mokoena", "role": "Frontend Developer", "skills": ["HTML", "CSS", "Vue.js"], "available": false },
+  { "id": 12, "name": "Emeka Eze", "role": "Cybersecurity Analyst", "skills": ["Penetration Testing", "Python", "Networking"], "available": true },
+  { "id": 13, "name": "Safia Wanjiru", "role": "UI/UX Designer", "skills": ["Figma", "Adobe XD", "Prototyping"], "available": false },
+  { "id": 14, "name": "Tendai Mutasa", "role": "Backend Developer", "skills": ["PHP", "Laravel", "MySQL"], "available": true },
+  { "id": 15, "name": "Yemi Adeyemi", "role": "Mobile Developer", "skills": ["React Native", "JavaScript", "Firebase"], "available": true }
+]
